@@ -9,7 +9,7 @@ https://github.com/zodboy/glofx-firmware-by-lsgd/releases/tag/v1.4.1
 
 | 文件 / File | 用途 / Purpose |
 | --- | --- |
-| [GLO_Updater_v1.3.0_R3.3.exe](https://github.com/zodboy/glofx-firmware-by-lsgd/releases/download/v1.4.1/GLO_Updater_v1.3.0_R3.3.exe) | Windows 升级器，自带 esptool 5.2.0，无需 Python / Windows updater, bundles esptool 5.2.0, no Python needed |
+| [GLO_Updater_v1.3.1.exe](https://github.com/zodboy/glofx-firmware-by-lsgd/releases/download/v1.4.1/GLO_Updater_v1.3.1.exe) | Windows 升级器，自带 esptool 5.2.0，无需 Python / Windows updater, bundles esptool 5.2.0, no Python needed |
 | [GLO-v1.4.1-R3-update.glo](https://github.com/zodboy/glofx-firmware-by-lsgd/releases/download/v1.4.1/GLO-v1.4.1-R3-update.glo) | 升级包，仅写运行应用分区 / update package, writes the running app partition only |
 | [SHA256SUMS.txt](https://github.com/zodboy/glofx-firmware-by-lsgd/releases/download/v1.4.1/SHA256SUMS.txt) | 校验清单 / checksum manifest |
 | [CHANGELOG.md](https://github.com/zodboy/glofx-firmware-by-lsgd/releases/download/v1.4.1/CHANGELOG.md) | 中英文更新日志 / bilingual changelog |
@@ -17,7 +17,7 @@ https://github.com/zodboy/glofx-firmware-by-lsgd/releases/tag/v1.4.1
 
 ## Quick start / 快速开始
 
-1. 下载 `GLO_Updater_v1.3.0_R3.3.exe` 与 `GLO-v1.4.1-R3-update.glo`。
+1. 下载 `GLO_Updater_v1.3.1.exe` 与 `GLO-v1.4.1-R3-update.glo`。
 2. 用 `SHA256SUMS.txt` 核对两个文件的 SHA-256（PowerShell：`Get-FileHash <file> -Algorithm SHA256`）。
 3. USB 连接效果器，降低功放/监听音量，运行 EXE，选择串口，加载本地 `.glo` 包后执行「一键升级」。
 4. 看到 `UPGRADE SUCCESS version=1.4.1` 才算成功。升级后若设备无历史增益配置，输出为 -20 dB 安全默认，
